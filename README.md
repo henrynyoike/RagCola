@@ -111,7 +111,7 @@ Optional document extraction dependencies:
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/USERNAME/RagCola.git
+git clone https://github.com/henrynyoike/RagCola.git
 cd RagCola
 ```
 
